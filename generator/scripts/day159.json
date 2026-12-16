@@ -1,0 +1,33 @@
+{
+  "day": 159,
+  "title": "What If Betelgeuse Exploded?",
+  "music": "epic",
+  "scenes": [
+    {"bg": "night", "say": "What if Betelgeuse exploded tonight?",
+     "props": [{"type": "planet", "kind": "sun", "x": 0.72, "y": 0.2, "r": 0.03}, {"type": "dug", "x": 0.5, "y": 0.69, "px": 12}],
+     "pill": {"text": "Betelgeuse", "color": "#e8452c", "y": 0.12}},
+    {"bg": "space", "say": "Betelgeuse is a red supergiant in Orion's shoulder, hundreds of times wider than our Sun.",
+     "props": [{"type": "planet", "kind": "lava", "x": 0.5, "y": 0.42, "r": 0.33}, {"type": "planet", "kind": "sun", "x": 0.86, "y": 0.6, "r": 0.012}],
+     "badge": {"label": "Size", "text": "~700x the Sun"}},
+    {"bg": "space", "say": "And it's running out of fuel. One day, its core will collapse, and it will blow apart in a supernova.",
+     "props": [{"type": "planet", "kind": "lava", "x": 0.5, "y": 0.42, "r": 0.33, "grow": -0.5}, {"type": "shockwave", "x": 0.5, "y": 0.42, "r": 0.5, "start": 0.65}, {"type": "flash", "color": "#fff3c0", "start": 0.65}],
+     "big": "supernova."},
+    {"bg": "night", "say": "From Earth, it would suddenly shine about as bright as a half moon.",
+     "props": [{"type": "planet", "kind": "sun", "x": 0.72, "y": 0.3, "r": 0.06, "grow": 0.4}, {"type": "dug", "x": 0.4, "y": 0.69, "px": 12}],
+     "pill": {"text": "Brightness: half moon", "color": "#5b3cff"}},
+    {"bg": "sky", "say": "You could even see it in the daytime, for weeks or months.",
+     "props": [{"type": "planet", "kind": "sun", "x": 0.3, "y": 0.18, "r": 0.025}, {"type": "dug", "x": 0.55, "y": 0.69, "px": 12, "hop": true}],
+     "badge": {"label": "Visible", "text": "In daylight"}},
+    {"bg": "space", "say": "But don't panic. It's around five hundred light years away. Far too distant to hurt us.",
+     "props": [{"type": "planet", "kind": "earth", "x": 0.5, "y": 0.42, "r": 0.24}],
+     "counter": {"from": 0, "to": 550, "suffix": " LY", "label": "light years away", "y": 0.08}},
+    {"bg": "space", "say": "A supernova would need to be under fifty light years away to really damage our ozone layer.",
+     "bars": [["Danger zone", 9, "<50 LY", "#e23c32"], ["Betelgeuse", 100, "~550 LY", "#34c759"]], "bars_y": 0.22},
+    {"bg": "night", "say": "After about a year, it would fade away for good, and Orion would lose its shoulder forever.",
+     "props": [{"type": "planet", "kind": "sun", "x": 0.7, "y": 0.2, "r": 0.06, "grow": -0.85}, {"type": "dug", "x": 0.5, "y": 0.69, "px": 12}],
+     "big": "forever."},
+    {"bg": "space", "say": "It could happen tomorrow, or in a hundred thousand years. Follow for more what ifs!",
+     "props": [{"type": "dug", "x": 0.5, "y": 0.55, "px": 16, "hop": true}],
+     "pill": {"text": "Follow for more", "color": "#e8452c", "y": 0.2}}
+  ]
+}
