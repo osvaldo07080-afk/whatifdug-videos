@@ -1,5 +1,5 @@
 {
-  "last_posted": 204,
+  "last_posted": 205,
   "note": "Day number of the last What If Dug video posted to Instagram. The scheduled posting task reads and updates this.",
   "log": [
     {
@@ -964,7 +964,11 @@
       "day": 204,
       "media_id": "18122994761615289",
       "posted_at": "2027-01-01T23:42:48Z"
+    },
+    {
+      "day": 205,
+      "media_id": "18084899147754051",
+      "posted_at": "2027-01-02T00:42:36Z"
     }
-  ],
-  "in_flight": 205
+  ]
 }
